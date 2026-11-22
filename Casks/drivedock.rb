@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "drivedock" do
-  version "0.5.2"
-  sha256 "cd71d3b2feaef00fe1d004dc5b59da8378cd4fa77f33fb2524f33f1fb8b6ed98"
+  version "0.6.0"
+  sha256 "28c2f56540db1756aab0ea92ce579ed3e9ea3a1d5d6f5f5c3209c73d535e17c0"
 
   url "https://github.com/its-sven/DriveDock/releases/download/v#{version}/DriveDock-#{version}.zip"
   name "DriveDock"
